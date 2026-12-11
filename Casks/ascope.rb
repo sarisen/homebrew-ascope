@@ -1,6 +1,6 @@
 cask "ascope" do
-  version "0.1.27"
-  sha256 "41a81d055b5c50a0a56bc4f8022a0a7aa9bcedc233c2f281804ea83b849930be"
+  version "0.1.28"
+  sha256 "c758615a59dfa50503074933b7e1cb2ea2f9182433b392a7ce26dc16b5214fe3"
 
   url "https://api.ascope.app/releases/Ascope-#{version}.dmg?ref=brew"
   name "Ascope"
